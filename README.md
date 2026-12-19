@@ -206,3 +206,27 @@ python ml/evaluate_model.py
 * **Production Build:** Exited `0` with all **21 routes prerendered and optimized** via Next.js Turbopack.
 * **Python AI Benchmark:** Exited `0` with **93.0% recall** and **83.6% accuracy** on labeled ground-truth subsidence sequences.
 * **Secret Scan:** Repository-wide audit confirmed **0 leaked API keys, tokens, or credentials**.
+
+---
+
+## 👨‍💻 Project Maintainer & Architecture
+
+- **Lead Architect & Maintainer**: [Ronald Rex](https://github.com/RONALD-REX-7) — Embedded firmware architecture, geotechnical IoT telemetry, and ML subsidence detection models.
+
+---
+
+## 8. Integrated Public Evidence Hub (`/evidence`)
+
+The standalone `SIH26025-Evidence-Hub` site has been merged directly into this unified MineGuard application under `/evidence/*` (11 routes: Overview, System, Edge AI, Communication, GIS & InSAR, Demo Rig, Validation, Cost & BOM, Limitations, References, and Source).
+
+- **Unified Live URL:** [https://mineguard-sih26025.vercel.app/evidence](https://mineguard-sih26025.vercel.app/evidence)
+- **QR Code Asset:** [`public/evidence/sih26025-evidence-hub-qr.png`](./public/evidence/sih26025-evidence-hub-qr.png)
+- **Archived Docs & Source Material:** [`docs/evidence-hub/`](./docs/evidence-hub/)
+- **Global Typography Policy:** Strictly **Times New Roman** (titles, headings, KPIs, important labels) and **Arial** (body text, tables, navigation, controls, numeric readouts with `tabular-nums`).
+
+---
+
+## 9. License
+
+This repository is licensed under the [MIT License](./LICENSE).  
+Copyright (c) 2026 Ronald Rex C H.
