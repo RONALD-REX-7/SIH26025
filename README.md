@@ -220,7 +220,6 @@ python ml/evaluate_model.py
 The standalone `SIH26025-Evidence-Hub` site has been merged directly into this unified MineGuard application under `/evidence/*` (11 routes: Overview, System, Edge AI, Communication, GIS & InSAR, Demo Rig, Validation, Cost & BOM, Limitations, References, and Source).
 
 - **Unified Live URL:** [https://mineguard-sih26025.vercel.app/evidence](https://mineguard-sih26025.vercel.app/evidence)
-- **QR Code Asset:** [`public/evidence/sih26025-evidence-hub-qr.png`](./public/evidence/sih26025-evidence-hub-qr.png)
 - **Archived Docs & Source Material:** [`docs/evidence-hub/`](./docs/evidence-hub/)
 - **Global Typography Policy:** Strictly **Times New Roman** (titles, headings, KPIs, important labels) and **Arial** (body text, tables, navigation, controls, numeric readouts with `tabular-nums`).
 

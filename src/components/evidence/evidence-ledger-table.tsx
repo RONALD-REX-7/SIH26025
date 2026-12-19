@@ -158,8 +158,8 @@ export function EvidenceLedgerTable() {
                     </tr>
                     {isOpen && (
                       <tr className="bg-[#F8FAF9]">
-                        <td colSpan={7} className="p-4 border-b border-[#D7DEDC]">
-                          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                        <td colSpan={7} className="p-5 border-b border-[#D7DEDC]">
+                          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-[13px] leading-relaxed">
                             <div>
                               <div className="font-semibold text-[#173B57] uppercase tracking-wider mb-1">
                                 Source &amp; Method
