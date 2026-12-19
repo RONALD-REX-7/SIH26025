@@ -18,6 +18,10 @@ import {
   Radio,
   Server,
   Play,
+  ShieldCheck,
+  FlaskConical,
+  AlertTriangle,
+  MonitorPlay,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAlertStore } from '@/lib/alerts/alert-store';
@@ -69,6 +73,15 @@ const NAV_GROUPS: NavGroup[] = [
       { name: 'Safety Thresholds', href: '/settings', icon: Settings },
     ],
   },
+  {
+    groupName: 'EVIDENCE',
+    items: [
+      { name: 'Evidence Hub', href: '/evidence', icon: ShieldCheck },
+      { name: 'Validation Suite', href: '/evidence/validation', icon: FlaskConical },
+      { name: 'Live Demo Rig', href: '/evidence/demo', icon: MonitorPlay },
+      { name: 'Limitations & Claims', href: '/evidence/limitations', icon: AlertTriangle },
+    ],
+  },
 ];
 
 interface SidebarNavProps {
@@ -89,7 +102,7 @@ export function SidebarNav({ className, onItemClick }: SidebarNavProps) {
             25
           </div>
           <div className="min-w-0">
-            <div className="font-semibold text-sm tracking-tight text-[#173B57]">
+            <div className="font-title font-bold text-sm tracking-tight text-[#173B57]">
               SIH26025 &bull; CMR 112
             </div>
             <p className="text-xs text-[#52606D] truncate">
@@ -103,7 +116,7 @@ export function SidebarNav({ className, onItemClick }: SidebarNavProps) {
       <nav className="flex-1 px-2.5 py-3 space-y-4 overflow-y-auto">
         {NAV_GROUPS.map((group) => (
           <div key={group.groupName} className="space-y-1">
-            <div className="px-2 text-[11px] font-semibold uppercase tracking-wider text-[#74808A]">
+            <div className="px-2 font-title text-[11px] font-bold uppercase tracking-wider text-[#74808A]">
               {group.groupName}
             </div>
             <div className="space-y-0.5">
